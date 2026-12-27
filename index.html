@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Амели — Студия красоты и косметологии в Хасавюрте | Онлайн-запись</title>
+    <meta name="description" content="Студия красоты и эстетической косметологии «Амели» в Хасавюрте. Косметология, лазерная эпиляция, уход за волосами, маникюр и педикюр. Запись онлайн.">
+    <style>
+        :root {
+            --bg-main: #141013;
+            --bg-card: #1f191d;
+            --bg-card-hover: #2a2227;
+            --accent: #f472b6;
+            --accent-gold: #e5c07b;
+            --accent-hover: #ec4899;
+            --text-main: #fdf8fa;
+            --text-muted: #bcaab3;
+            --border: #362b32;
+            --whatsapp: #22c55e;
+            --whatsapp-hover: #16a34a;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.55;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(20, 16, 19, 0.94);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            padding: 14px 0;
+        }
+
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+            text-decoration: none;
+        }
+
+        .logo-title {
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            color: var(--accent-gold);
+            text-transform: uppercase;
+            line-height: 1.1;
+        }
+
+        .logo-sub {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 24px;
+        }
+
+        .nav-links a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .header-contacts {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 11px 20px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 14px;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn-accent {
+            background: var(--accent);
+            color: #141013;
+        }
+
+        .btn-accent:hover {
+            background: var(--accent-hover);
+            color: #ffffff;
+            transform: translateY(-1px);
+        }
+
+        .btn-wa {
+            background: var(--whatsapp);
+            color: #052e16;
+        }
+
+        .btn-wa:hover {
+            background: var(--whatsapp-hover);
+            color: #ffffff;
+            transform: translateY(-1px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--text-main);
+            border: 1px solid var(--border);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+        /* Hero */
+        .hero {
+            padding: 64px 0 56px;
+            background: radial-gradient(circle at top right, rgba(244, 114, 182, 0.15), transparent 55%);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 36px;
+            align-items: center;
+        }
+
+        .badge-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+
+        .badge {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--accent-gold);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 6px 12px;
+            border-radius: 50px;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            line-height: 1.2;
+            font-weight: 800;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero p {
+            color: var(--text-muted);
+            font-size: 16px;
+            margin-bottom: 28px;
+            max-width: 560px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 32px;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+        }
+
+        .stat-item strong {
+            display: block;
+            font-size: 22px;
+            color: var(--accent-gold);
+            font-weight: 800;
+        }
+
+        .stat-item span {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        .hero-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 28px;
+        }
+
+        .hero-card h3 {
+            font-size: 20px;
+            margin-bottom: 14px;
+        }
+
+        .info-list {
+            list-style: none;
+            margin-bottom: 22px;
+        }
+
+        .info-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid var(--border);
+            font-size: 14px;
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .info-list li:last-child {
+            border-bottom: none;
+        }
+
+        .info-list span {
+            color: var(--text-muted);
+        }
+
+        .info-list strong {
+            color: var(--text-main);
+            text-align: right;
+        }
+
+        /* Sections */
+        section {
+            padding: 56px 0;
+        }
+
+        .section-title {
+            font-size: 30px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .section-sub {
+            color: var(--text-muted);
+            font-size: 15px;
+            margin-bottom: 32px;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .service-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: border-color 0.2s, transform 0.2s;
+        }
+
+        .service-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        .service-tag {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+        }
+
+        .service-card h3 {
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-bottom: 18px;
+        }
+
+        .service-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 14px;
+            border-top: 1px solid var(--border);
+        }
+
+        .price-val {
+            font-weight: 800;
+            font-size: 16px;
+            color: var(--text-main);
+        }
+
+        /* Booking Constructor */
+        .calc-wrapper {
+            background: var(--bg-card);
+            border: 1px solid var(--accent);
+            border-radius: 20px;
+            padding: 32px;
+            display: grid;
+            grid-template-columns: 1.3fr 0.7fr;
+            gap: 32px;
+            align-items: start;
+        }
+
+        .checklist {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .check-item {
+            background: var(--bg-main);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 12px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            cursor: pointer;
+            transition: border-color 0.2s;
+            user-select: none;
+        }
+
+        .check-item.selected {
+            border-color: var(--accent);
+            background: rgba(244, 114, 182, 0.1);
+        }
+
+        .check-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .check-box {
+            width: 18px;
+            height: 18px;
+            border-radius: 5px;
+            border: 2px solid var(--text-muted);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            color: transparent;
+            flex-shrink: 0;
+        }
+
+        .check-item.selected .check-box {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #141013;
+            font-weight: 900;
+        }
+
+        .check-name {
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .check-price {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--accent-gold);
+            white-space: nowrap;
+        }
+
+        .pill-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .pill-btn {
+            background: var(--bg-main);
+            border: 1px solid var(--border);
+            color: var(--text-muted);
+            padding: 9px 14px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .pill-btn.active {
+            border-color: var(--accent);
+            background: rgba(244, 114, 182, 0.15);
+            color: var(--accent);
+        }
+
+        .summary-box {
+            background: var(--bg-main);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .summary-box small {
+            color: var(--text-muted);
+            font-size: 13px;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .total-sum {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--accent-gold);
+            margin-bottom: 10px;
+        }
+
+        .summary-note {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 36px 0;
+            background: #0d0a0c;
+        }
+
+        .footer-grid {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+        }
+
+        @media (max-width: 860px) {
+            .nav-links { display: none; }
+            .hero-grid, .calc-wrapper, .services-grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 28px; }
+        }
+
+        @media (max-width: 540px) {
+            .checklist, .hero-stats { grid-template-columns: 1fr; gap: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <span class="logo-title">АМЕЛИ</span>
+                <span class="logo-sub">Студия красоты и косметологии • Хасавюрт</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#services">Услуги</a>
+                <a href="#booking">Онлайн-запись</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <div class="header-contacts">
+                <button type="button" class="btn btn-wa" onclick="quickWhatsApp('Ассаламу алейкум! Хочу записаться на процедуру в студию красоты «Амели».')">Запись в WhatsApp</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div>
+                <div class="badge-row">
+                    <span class="badge">★ Рейтинг 5.0 на Картах • Хасавюрт</span>
+                    <span class="badge">Сертифицированные мастера и стерильность</span>
+                </div>
+                <h1>Эстетическая косметология и <span>студия красоты</span> в Хасавюрте</h1>
+                <p>Бережный уход за кожей лица и тела, диодная лазерная эпиляция, сложное окрашивание и восстановление волос, эстетический маникюр. Запишитесь на удобное окошко онлайн без ожидания ответа.</p>
+                <div class="hero-actions">
+                    <a href="#booking" class="btn btn-accent">Выбрать процедуры и время</a>
+                    <button type="button" class="btn btn-outline" onclick="quickWhatsApp('Ассаламу алейкум! Подскажите, какие окошки свободны на ближайшее время?')">Узнать свободные окошки</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong>100%</strong>
+                        <span>стерилизация по СанПиН</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>Премиум</strong>
+                        <span>профессиональная косметика</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>Уютно</strong>
+                        <span>отдельные кабинеты и сервис</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <h3>Информация для гостей</h3>
+                <ul class="info-list">
+                    <li><span>Город:</span> <strong>г. Хасавюрт (центр)</strong></li>
+                    <li><span>График работы:</span> <strong>Ежедневно 09:00 – 20:00</strong></li>
+                    <li><span>Консультация:</span> <strong>Бесплатный подбор ухода</strong></li>
+                    <li><span>Подарочные сертификаты:</span> <strong>В наличии на любую сумму</strong></li>
+                </ul>
+                <button type="button" class="btn btn-accent" style="width: 100%;" onclick="quickWhatsApp('Ассаламу алейкум! Нужна консультация специалиста студии «Амели».')">Задать вопрос мастеру</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">Направления студии</h2>
+            <p class="section-sub">Комплексный уход за вашей красотой и здоровьем от опытных мастеров</p>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div>
+                        <div class="service-tag">Уход за лицом</div>
+                        <h3>Эстетическая косметология</h3>
+                        <p>Ультразвуковая и комбинированная чистка лица, мягкие всесезонные пилинги, уходовые программы для сияния и увлажнения кожи.</p>
+                    </div>
+                    <div class="service-footer">
+                        <span class="price-val">от 2 500 ₽</span>
+                        <button type="button" class="btn btn-outline" onclick="quickWhatsApp('Ассаламу алейкум! Хочу записаться к косметологу в студию «Амели».')">Записаться</button>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div>
+                        <div class="service-tag">Гладкая кожа</div>
+                        <h3>Лазерная эпиляция</h3>
+                        <p>Безболезненное удаление нежелательных волос на современном диодном лазере с системой охлаждения. Выгодные абонементы на комплексы.</p>
+                    </div>
+                    <div class="service-footer">
+                        <span class="price-val">от 1 200 ₽</span>
+                        <button type="button" class="btn btn-outline" onclick="quickWhatsApp('Ассаламу алейкум! Хочу записаться на лазерную эпиляцию.')">Записаться</button>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div>
+                        <div class="service-tag">Волосы</div>
+                        <h3>Окрашивание, стрижки и уход</h3>
+                        <p>Аиртач, шатуш, тонирование, холодное восстановление, кератин и ботокс для блеска и здоровья волос.</p>
+                    </div>
+                    <div class="service-footer">
+                        <span class="price-val">от 2 000 ₽</span>
+                        <button type="button" class="btn btn-outline" onclick="quickWhatsApp('Ассаламу алейкум! Хочу записаться к мастеру по волосам.')">Записаться</button>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div>
+                        <div class="service-tag">Руки и взгляд</div>
+                        <h3>Маникюр, педикюр и брови</h3>
+                        <p>Комбинированный маникюр с укреплением, спа-педикюр, архитектура и окрашивание бровей, ламинирование ресниц.</p>
+                    </div>
+                    <div class="service-footer">
+                        <span class="price-val">от 1 500 ₽</span>
+                        <button type="button" class="btn btn-outline" onclick="quickWhatsApp('Ассаламу алейкум! Хочу записаться на маникюр / брови.')">Записаться</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="booking" style="padding-top: 10px;">
+        <div class="container">
+            <h2 class="section-title">Онлайн-запись на процедуры</h2>
+            <p class="section-sub">Отметьте нужные услуги и удобное время — администратор подтвердит окошко в WhatsApp</p>
+
+            <div class="calc-wrapper">
+                <div>
+                    <div style="font-size: 14px; font-weight: 700; margin-bottom: 10px;">1. Выберите процедуры (можно несколько):</div>
+                    <div class="checklist" id="procChecklist">
+                        <div class="check-item selected" data-price="2500" data-title="Комбинированная чистка лица">
+                            <div class="check-left">
+                                <div class="check-box">✓</div>
+                                <span class="check-name">Чистка лица</span>
+                            </div>
+                            <span class="check-price">2 500 ₽</span>
+                        </div>
+
+                        <div class="check-item" data-price="3500" data-title="Лазерная эпиляция (комплекс)">
+                            <div class="check-left">
+                                <div class="check-box">✓</div>
+                                <span class="check-name">Лазер (комплекс)</span>
+                            </div>
+                            <span class="check-price">3 500 ₽</span>
+                        </div>
+
+                        <div class="check-item" data-price="3000" data-title="Холодное восстановление волос">
+                            <div class="check-left">
+                                <div class="check-box">✓</div>
+                                <span class="check-name">Уход для волос</span>
+                            </div>
+                            <span class="check-price">3 000 ₽</span>
+                        </div>
+
+                        <div class="check-item" data-price="1800" data-title="Маникюр с покрытием">
+                            <div class="check-left">
+                                <div class="check-box">✓</div>
+                                <span class="check-name">Маникюр с покрытием</span>
+                            </div>
+                            <span class="check-price">1 800 ₽</span>
+                        </div>
+
+                        <div class="check-item" data-price="1200" data-title="Оформление и окрашивание бровей">
+                            <div class="check-left">
+                                <div class="check-box">✓</div>
+                                <span class="check-name">Архитектура бровей</span>
+                            </div>
+                            <span class="check-price">1 200 ₽</span>
+                        </div>
+
+                        <div class="check-item" data-price="2200" data-title="Пилинг / уходовая маска">
+                            <div class="check-left">
+                                <div class="check-box">✓</div>
+                                <span class="check-name">Пилинг и уход</span>
+                            </div>
+                            <span class="check-price">2 200 ₽</span>
+                        </div>
+                    </div>
+
+                    <div style="font-size: 14px; font-weight: 700; margin-bottom: 10px;">2. Удобное время визита:</div>
+                    <div class="pill-row" id="timeGroup">
+                        <button type="button" class="pill-btn active" data-time="Сегодня в ближайшее свободное окно">Сегодня</button>
+                        <button type="button" class="pill-btn" data-time="Завтра в первой половине дня (09:00 – 14:00)">Завтра утром</button>
+                        <button type="button" class="pill-btn" data-time="Завтра во второй половине дня (14:00 – 20:00)">Завтра после обеда</button>
+                        <button type="button" class="pill-btn" data-time="В ближайшие выходные">На выходные</button>
+                    </div>
+                </div>
+
+                <div class="summary-box">
+                    <small>Предварительная сумма:</small>
+                    <div class="total-sum" id="totalSum">2 500 ₽</div>
+                    <p class="summary-note">Точное время и выбор мастера согласуются с администратором в WhatsApp</p>
+                    <button type="button" id="sendBookBtn" class="btn btn-wa" style="width: 100%; font-size: 15px;">Записаться в WhatsApp</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacts">
+        <div class="container footer-grid">
+            <div>
+                <div class="logo-title" style="margin-bottom: 4px;">АМЕЛИ</div>
+                <p style="color: var(--text-muted); font-size: 14px;">г. Хасавюрт • Студия красоты и косметологии • Ежедневно 09:00 – 20:00</p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+                <button type="button" class="btn btn-wa" onclick="quickWhatsApp('Ассаламу алейкум! Хочу записаться в студию красоты «Амели».')">Написать в WhatsApp</button>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ВСТАВЬ СЮДА НОМЕР WHATSAPP САЛОНА КРАСОТЫ С КАРТ (в формате 7928XXXXXXX)
+        const waPhone = '79280000000';
+        const waBase = 'https://wa.me';
+
+        function quickWhatsApp(message) {
+            window.open(waBase + waPhone + '?text=' + encodeURIComponent(message), '_blank');
+        }
+
+        const checkItems = document.querySelectorAll('.check-item');
+        const timeBtns = document.querySelectorAll('#timeGroup .pill-btn');
+        const totalSumEl = document.getElementById('totalSum');
+        const sendBookBtn = document.getElementById('sendBookBtn');
+
+        let selectedTime = 'Сегодня в ближайшее свободное окно';
+
+        function recalc() {
+            let sum = 0;
+            checkItems.forEach(item => {
+                if (item.classList.contains('selected')) {
+                    sum += parseFloat(item.dataset.price);
+                }
+            });
+            totalSumEl.textContent = sum.toLocaleString('ru-RU') + ' ₽';
+            return sum;
+        }
+
+        checkItems.forEach(item => {
+            item.addEventListener('click', () => {
+                item.classList.toggle('selected');
+                recalc();
+            });
+        });
+
+        timeBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                timeBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                selectedTime = btn.dataset.time;
+            });
+        });
+
+        sendBookBtn.addEventListener('click', () => {
+            const selectedProcs = [];
+            checkItems.forEach(item => {
+                if (item.classList.contains('selected')) {
+                    selectedProcs.push('• ' + item.dataset.title);
+                }
+            });
+            const total = recalc();
+            const listText = selectedProcs.length ? selectedProcs.join('\n') : '• Консультация специалиста';
+            const msg = `Ассаламу алейкум! Хочу записаться в студию «Амели»:\nПроцедуры:\n${listText}\nЖелаемое время: ${selectedTime}\nОриентировочная сумма: ${total.toLocaleString('ru-RU')} ₽`;
+            quickWhatsApp(msg);
+        });
+
+        recalc();
+    </script>
+</body>
+</html>
